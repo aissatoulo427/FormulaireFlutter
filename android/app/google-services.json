@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1049524900405",
+    "project_id": "exam-flutter-fc01e",
+    "storage_bucket": "exam-flutter-fc01e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1049524900405:android:e84265170e4e5c2c26d77c",
+        "android_client_info": {
+          "package_name": "com.example.formulaire"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAjL7GRqy7L7fa4brLIrIUQfegAADwLPOQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
